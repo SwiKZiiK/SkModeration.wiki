@@ -1,0 +1,2 @@
+- English wiki
+- French wiki
