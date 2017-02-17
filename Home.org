@@ -2,4 +2,4 @@ Bienvenue dans le wiki de SkModeration !
 
 Sommaire : 
 
-- Pas de sommaire pour le moment (vous pouvez retrouver l'avancement du script [[https://github.com/SwiKZiiK/SkModeration/wiki/FR-Avancement-du-script][ici]] !
+- Pas de sommaire pour le moment (vous pouvez retrouver l'avancement du script [[https://github.com/SwiKZiiK/SkModeration/wiki/Avancement-du-script][ici]] !
