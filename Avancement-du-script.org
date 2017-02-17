@@ -3,46 +3,42 @@ Voici l'avancement du script :
 
 -> Corps :
 
+- Fonctions principales : ✔ !
 
->> Fonctions principales : ✔ !
-
->> Génération de fichiers de configuration : ✔ !
+- Génération de fichiers de configuration : ✔ !
 
 
 -> Éléments :
 
+- Mute temporaire : ✔ !
 
->> Mute temporaire : ✔ !
+- Mute définitif : ✔ !
 
->> Mute définitif : ✔ !
+- Dé-mute : ✔ !
 
->> Dé-mute : ✔ !
+- Bannissement temporaire : ✔ !
 
->> Bannissement temporaire : ✔ !
+- Bannissement définitif : ✔ !
 
->> Bannissement définitif : ✔ !
+- Dé-ban : ✔ !
 
->> Dé-ban : ✔ !
+- Éjection : ✘ !
 
->> Éjection : ✗ !
+- Immobilisation : ✘ !
 
->> Immobilisation : ✘ !
+- Système d'avertissements avancé : ✘ !
 
->> Mobilisation : ✘ !
+- Système d'historique de sanctions : ✘ !
 
->> Système d'avertissements avancé : ✘ !
+- Panel d'informations d'un joueur : ✘ !
 
->> Système d'historique de sanctions : ✘ !
+- Inventaire de modérateur : ✘ !
 
->> Panel d'informations d'un joueur : ✘ !
+- Système de report avancé : ✘ !
 
->> Inventaire de modérateur : ✘ !
+- Gestion de chat avancée : ✘ !
 
->> Système de report avancé : ✘ !
-
->> Gestion de chat avancée : ✘ !
-
->> Panel de gestion d'un joueur : ✘ !
+- Panel de gestion d'un joueur : ✘ !
 
 
 # Il se peut que d'autres choses peuvent être ajoutées !
