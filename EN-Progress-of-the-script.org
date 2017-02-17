@@ -2,7 +2,7 @@ Here is the progress of the script :
 
 -> Body :
 
->> Main API: ✘ !
+>> Main API : ✘ !
 
 >> Generating configuration files : ✘ !
 
