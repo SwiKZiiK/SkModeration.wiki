@@ -1,7 +1,7 @@
 Voici l'avancement du script : 
 
 
---> Corps :
+-> Corps :
 
 
 >> API principale : ✘ !
@@ -11,7 +11,7 @@ Voici l'avancement du script :
 >> API avancée : ✘ (A voir) !
 
 
---> Éléments :
+-> Éléments :
 
 
 >> Mute temporaire : ✘ !
