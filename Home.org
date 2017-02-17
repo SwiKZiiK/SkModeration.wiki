@@ -1,11 +1,5 @@
-EN : Welcome to the SkModeration wiki !
+Bienvenue dans le wiki de SkModeration !
 
-FR : Bienvenue dans le wiki de SkModeration !
+Sommaire : 
 
->> EN : 
-
-  -> Progess of the script
-
->> FR : 
-
-  -> Avancement du script
+- Pas de sommaire pour le moment (vous pouvez retrouver l'avancement du script [[https://github.com/SwiKZiiK/SkModeration/wiki/FR-Avancement-du-script][ici]] !
