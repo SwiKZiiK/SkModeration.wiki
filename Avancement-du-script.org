@@ -24,7 +24,7 @@ Voici l'avancement du script :
 
 >> Dé-ban : ✔ !
 
->> Éjection : ✘ !
+>> Éjection : ✗ !
 
 >> Immobilisation : ✘ !
 
