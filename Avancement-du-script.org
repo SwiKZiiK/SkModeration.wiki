@@ -3,6 +3,7 @@ Voici l'avancement du script :
 --> Corps :
 
 >> API principale : ✘ !
+
 >> Génération de fichiers de configuration : ✘ !
 >> API avancée : ✘ (A voir) !
 
